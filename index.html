@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherNow | Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌤️ WeatherNow</h1>
+            <p>Discover the weather anywhere in the world</p>
+        </header>
+        <section class="search-box">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name (e.g. Delhi)">
+            <button id="searchBtn">Search</button>
+        </section>
+        <p id="message"></p>
+        <main id="weatherContainer" class="hidden">
+            <div class="weather-card">
+                <div class="location">
+                    <h2 id="cityName">City</h2>
+                    <p id="localTime"></p>
+                </div>
+                <div class="current-weather">
+                    <img id="weatherIcon" src="" alt="Weather icon">
+                    <div>
+                        <h1 id="temperature">--°C</h1>
+                        <p id="condition">Weather condition</p>
+                    </div>
+                </div>
+                <p class="feels">
+                    Feels Like: <span id="feelsLike">--</span>°C
+                </p>
+                <div class="details">
+                    <div class="detail">
+                        <span>💧</span>
+                        <h3>Humidity</h3>
+                        <p id="humidity">--%</p>
+                    </div>
+                    <div class="detail">
+                        <span>💨</span>
+                        <h3>Wind Speed</h3>
+                        <p id="wind">-- km/h</p>
+                    </div>
+                    <div class="detail">
+                        <span>☀️</span>
+                        <h3>UV Index</h3>
+                        <p id="uv">--</p>
+                    </div>
+                    <div class="detail">
+                        <span>👁️</span>
+                        <h3>Visibility</h3>
+                        <p id="visibility">-- km</p>
+                    </div>
+                </div>
+            </div>
+            <section class="forecast-section">
+                <h2>3-Day Forecast</h2>
+                <div id="forecast" class="forecast-grid"></div>
+            </section>
+        </main>
+        <footer>
+            <p>Weather data powered by WeatherAPI.com</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
